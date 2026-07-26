@@ -1,9 +1,8 @@
 <h2 align="left">Hi there, I'm Indra</h2>
 <p>Full Stack Developer with experience building modern web applications using React, Next.js, TypeScript, Node.js, Strapi, and relational databases such as MySQL and MariaDB.</p>
 
-<h3 align="left">Tech Stack</h3>
-
-
+---
+<h3 align="left">🧰 Languages and Tools</h3>
 
 ![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
