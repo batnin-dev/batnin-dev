@@ -1,9 +1,10 @@
-<h2 align="left">Hi there, I'm Indra 👋</h2>
-<h3 align="left">Software Developer<h3>
-<p align="left">I build modern web applications with TypeScript, React, Next.js and Node.js, working across frontend, backend, REST APIs and relational databases.</p>
+## Hi there👋
+I'm Indra a Software Developer
 
----
-<h3 align="left">🧰 Tech Stack</h3>
+I have with experience building mordern web applications with React, Next.js, TypeScript, Node.js, Strapi, and relational databases such as MySQL and MariaDB.
+
+
+## 🧰 Tech Stack
 
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
 ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
