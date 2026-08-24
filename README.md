@@ -2,13 +2,16 @@
 
 Software Developer aus Deutschland mit Fokus auf moderne Web-Anwendungen. Ich baue Frontend- und Backend-Lösungen mit **React**, **Next.js**, **TypeScript** und **Node.js** – von der Konzeption über die API-Anbindung bis zum fertigen Feature.
 
+<!--
 - 💼 Zuletzt tätig als Softwareentwicklerin bei **AM GmbH** – Entwicklung & Erweiterung moderner Webanwendungen, Arbeit mit einem Headless CMS (Strapi) und REST-APIs
 - 🔭 Aktuell auf der Suche nach einer neuen Herausforderung als Software Developer
 - 🎓 Ausbildung zur Fachinformatikerin für Anwendungsentwicklung (Abschluss 2025)
 - 🤖 Arbeite produktiv mit AI-Assisted-Development-Tools (Claude, GitHub Copilot) zur Beschleunigung von Entwicklung, Analyse und Code-Optimierung
 - 🌱 Interessiert an sauberer Architektur, gut dokumentiertem Code und agiler Zusammenarbeit im Scrum-Team
-- 📫 Erreichbar über:
+- 📫 Erreichbar über: LinkedIn · Portfolio · E-Mail
 
+(Links bitte durch deine echten URLs ersetzen)
+-->
 
 
 ## 🧰 Tech Stack
