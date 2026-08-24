@@ -1,6 +1,6 @@
 <h2 align="left">Hi there, I'm Indra 👋</h2>
-<h3>Software Developer<h3>
-<p>I build modern web applications with TypeScript, React, Next.js and Node.js, working across frontend, backend, REST APIs and relational databases.</p>
+<h3 align="left">Software Developer<h3>
+<p align="left">I build modern web applications with TypeScript, React, Next.js and Node.js, working across frontend, backend, REST APIs and relational databases.</p>
 
 ---
 <h3 align="left">🧰 Tech Stack</h3>
